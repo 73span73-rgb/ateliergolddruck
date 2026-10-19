@@ -31,6 +31,16 @@
       "source": "/Startup-Booted/",
       "destination": "/startup-booted",
       "permanent": true
+    },
+    {
+      "source": "/Analyzingmarket-Com",
+      "destination": "/analyzingmarket-com",
+      "permanent": true
+    },
+    {
+      "source": "/Analyzingmarket-Com/",
+      "destination": "/analyzingmarket-com",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -217,6 +227,14 @@
     {
       "source": "/startup-booted",
       "destination": "/startup-booted.html"
+    },
+    {
+      "source": "/analyzingmarket-com/",
+      "destination": "/analyzingmarket-com.html"
+    },
+    {
+      "source": "/analyzingmarket-com",
+      "destination": "/analyzingmarket-com.html"
     }
   ],
   "headers": [
