@@ -41,6 +41,16 @@
       "source": "/Analyzingmarket-Com/",
       "destination": "/analyzingmarket-com",
       "permanent": true
+    },
+    {
+      "source": "/Build-Authority-Expand-Reach-Shape-What-s-Next",
+      "destination": "/build-authority-expand-reach-shape-what-s-next",
+      "permanent": true
+    },
+    {
+      "source": "/Build-Authority-Expand-Reach-Shape-What-s-Next/",
+      "destination": "/build-authority-expand-reach-shape-what-s-next",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -235,6 +245,14 @@
     {
       "source": "/analyzingmarket-com",
       "destination": "/analyzingmarket-com.html"
+    },
+    {
+      "source": "/build-authority-expand-reach-shape-what-s-next/",
+      "destination": "/build-authority-expand-reach-shape-what-s-next.html"
+    },
+    {
+      "source": "/build-authority-expand-reach-shape-what-s-next",
+      "destination": "/build-authority-expand-reach-shape-what-s-next.html"
     }
   ],
   "headers": [
