@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/modo-us/",
+      "destination": "/modo-us.html"
+    },
+    {
+      "source": "/modo-us",
+      "destination": "/modo-us.html"
+    },
+    {
       "source": "/glaadvoice-com/",
       "destination": "/glaadvoice-com.html"
     },
