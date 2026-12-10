@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/realtor-com/",
+      "destination": "/realtor-com.html"
+    },
+    {
+      "source": "/realtor-com",
+      "destination": "/realtor-com.html"
+    },
+    {
       "source": "/modo-us/",
       "destination": "/modo-us.html"
     },
