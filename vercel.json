@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/ghost-of-yotei/",
+      "destination": "/ghost-of-yotei.html"
+    },
+    {
+      "source": "/ghost-of-yotei",
+      "destination": "/ghost-of-yotei.html"
+    },
+    {
       "source": "/realtor-com/",
       "destination": "/realtor-com.html"
     },
