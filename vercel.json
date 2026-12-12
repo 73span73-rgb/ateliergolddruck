@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/droven-io-ai-startup/",
+      "destination": "/droven-io-ai-startup.html"
+    },
+    {
+      "source": "/droven-io-ai-startup",
+      "destination": "/droven-io-ai-startup.html"
+    },
+    {
       "source": "/ghost-of-yotei/",
       "destination": "/ghost-of-yotei.html"
     },
