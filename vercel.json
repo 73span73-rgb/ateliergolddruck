@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/droven-io-ai-tools-2026/",
+      "destination": "/droven-io-ai-tools-2026.html"
+    },
+    {
+      "source": "/droven-io-ai-tools-2026",
+      "destination": "/droven-io-ai-tools-2026.html"
+    },
+    {
       "source": "/droven-io-ai-startup/",
       "destination": "/droven-io-ai-startup.html"
     },
