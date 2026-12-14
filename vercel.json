@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/crypto30x-com/",
+      "destination": "/crypto30x-com.html"
+    },
+    {
+      "source": "/crypto30x-com",
+      "destination": "/crypto30x-com.html"
+    },
+    {
       "source": "/droven-io-ai-tools-2026/",
       "destination": "/droven-io-ai-tools-2026.html"
     },
