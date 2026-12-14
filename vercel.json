@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/eleads-login/",
+      "destination": "/eleads-login.html"
+    },
+    {
+      "source": "/eleads-login",
+      "destination": "/eleads-login.html"
+    },
+    {
       "source": "/crypto30x-com/",
       "destination": "/crypto30x-com.html"
     },
