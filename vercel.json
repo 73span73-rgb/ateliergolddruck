@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/jcpenney-kiosk/",
+      "destination": "/jcpenney-kiosk.html"
+    },
+    {
+      "source": "/jcpenney-kiosk",
+      "destination": "/jcpenney-kiosk.html"
+    },
+    {
       "source": "/eleads-login/",
       "destination": "/eleads-login.html"
     },
