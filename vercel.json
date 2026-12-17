@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/weird-wealth/",
+      "destination": "/weird-wealth.html"
+    },
+    {
+      "source": "/weird-wealth",
+      "destination": "/weird-wealth.html"
+    },
+    {
       "source": "/jcpenney-kiosk/",
       "destination": "/jcpenney-kiosk.html"
     },
