@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/ticketmaster-login/",
+      "destination": "/ticketmaster-login.html"
+    },
+    {
+      "source": "/ticketmaster-login",
+      "destination": "/ticketmaster-login.html"
+    },
+    {
       "source": "/foullrop85j-08-47h-gaming/",
       "destination": "/foullrop85j-08-47h-gaming.html"
     },
