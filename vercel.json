@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/navy-federal-login/",
+      "destination": "/navy-federal-login.html"
+    },
+    {
+      "source": "/navy-federal-login",
+      "destination": "/navy-federal-login.html"
+    },
+    {
       "source": "/ticketmaster-login/",
       "destination": "/ticketmaster-login.html"
     },
