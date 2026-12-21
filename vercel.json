@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/what-is-bios-boot-order/",
+      "destination": "/what-is-bios-boot-order.html"
+    },
+    {
+      "source": "/what-is-bios-boot-order",
+      "destination": "/what-is-bios-boot-order.html"
+    },
+    {
       "source": "/navy-federal-login/",
       "destination": "/navy-federal-login.html"
     },
