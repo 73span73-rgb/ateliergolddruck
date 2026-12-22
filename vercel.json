@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/ishowspeed-net-worth/",
+      "destination": "/ishowspeed-net-worth.html"
+    },
+    {
+      "source": "/ishowspeed-net-worth",
+      "destination": "/ishowspeed-net-worth.html"
+    },
+    {
       "source": "/what-is-bios-boot-order/",
       "destination": "/what-is-bios-boot-order.html"
     },
