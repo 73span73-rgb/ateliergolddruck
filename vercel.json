@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/shadow-on-laptop-screen/",
+      "destination": "/shadow-on-laptop-screen.html"
+    },
+    {
+      "source": "/shadow-on-laptop-screen",
+      "destination": "/shadow-on-laptop-screen.html"
+    },
+    {
       "source": "/ishowspeed-net-worth/",
       "destination": "/ishowspeed-net-worth.html"
     },
