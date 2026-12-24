@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/dark-shadow-on-computer-screen/",
+      "destination": "/dark-shadow-on-computer-screen.html"
+    },
+    {
+      "source": "/dark-shadow-on-computer-screen",
+      "destination": "/dark-shadow-on-computer-screen.html"
+    },
+    {
       "source": "/shadow-on-laptop-screen/",
       "destination": "/shadow-on-laptop-screen.html"
     },
