@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/jared-isaacman-harbortouch/",
+      "destination": "/jared-isaacman-harbortouch.html"
+    },
+    {
+      "source": "/jared-isaacman-harbortouch",
+      "destination": "/jared-isaacman-harbortouch.html"
+    },
+    {
       "source": "/dark-shadow-on-computer-screen/",
       "destination": "/dark-shadow-on-computer-screen.html"
     },
