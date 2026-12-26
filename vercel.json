@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/new-bank-withdrawal-rules-2026/",
+      "destination": "/new-bank-withdrawal-rules-2026.html"
+    },
+    {
+      "source": "/new-bank-withdrawal-rules-2026",
+      "destination": "/new-bank-withdrawal-rules-2026.html"
+    },
+    {
       "source": "/jared-isaacman-harbortouch/",
       "destination": "/jared-isaacman-harbortouch.html"
     },
