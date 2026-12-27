@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/wolfram-alpha-vs-siri/",
+      "destination": "/wolfram-alpha-vs-siri.html"
+    },
+    {
+      "source": "/wolfram-alpha-vs-siri",
+      "destination": "/wolfram-alpha-vs-siri.html"
+    },
+    {
       "source": "/new-bank-withdrawal-rules-2026/",
       "destination": "/new-bank-withdrawal-rules-2026.html"
     },
