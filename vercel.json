@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/georgia-business-entity-search/",
+      "destination": "/georgia-business-entity-search.html"
+    },
+    {
+      "source": "/georgia-business-entity-search",
+      "destination": "/georgia-business-entity-search.html"
+    },
+    {
       "source": "/wolfram-alpha-vs-siri/",
       "destination": "/wolfram-alpha-vs-siri.html"
     },
