@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/bowlero-blaine-minnesota/",
+      "destination": "/bowlero-blaine-minnesota.html"
+    },
+    {
+      "source": "/bowlero-blaine-minnesota",
+      "destination": "/bowlero-blaine-minnesota.html"
+    },
+    {
       "source": "/georgia-business-entity-search/",
       "destination": "/georgia-business-entity-search.html"
     },
