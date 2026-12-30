@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/iphone-android-vpn-usage-warning/",
+      "destination": "/iphone-android-vpn-usage-warning.html"
+    },
+    {
+      "source": "/iphone-android-vpn-usage-warning",
+      "destination": "/iphone-android-vpn-usage-warning.html"
+    },
+    {
       "source": "/bowlero-blaine-minnesota/",
       "destination": "/bowlero-blaine-minnesota.html"
     },
