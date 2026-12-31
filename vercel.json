@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/neurogum-net-worth/",
+      "destination": "/neurogum-net-worth.html"
+    },
+    {
+      "source": "/neurogum-net-worth",
+      "destination": "/neurogum-net-worth.html"
+    },
+    {
       "source": "/iphone-android-vpn-usage-warning/",
       "destination": "/iphone-android-vpn-usage-warning.html"
     },
