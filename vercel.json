@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/game-of-thrones-sports/",
+      "destination": "/game-of-thrones-sports.html"
+    },
+    {
+      "source": "/game-of-thrones-sports",
+      "destination": "/game-of-thrones-sports.html"
+    },
+    {
       "source": "/neurogum-net-worth/",
       "destination": "/neurogum-net-worth.html"
     },
