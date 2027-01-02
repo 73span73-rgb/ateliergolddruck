@@ -55,6 +55,14 @@
   ],
   "rewrites": [
     {
+      "source": "/chicago-cubs-vs-cincinnati-reds-match-player-stats/",
+      "destination": "/chicago-cubs-vs-cincinnati-reds-match-player-stats.html"
+    },
+    {
+      "source": "/chicago-cubs-vs-cincinnati-reds-match-player-stats",
+      "destination": "/chicago-cubs-vs-cincinnati-reds-match-player-stats.html"
+    },
+    {
       "source": "/game-of-thrones-sports/",
       "destination": "/game-of-thrones-sports.html"
     },
